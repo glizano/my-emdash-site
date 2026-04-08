@@ -21,7 +21,7 @@
 	],
 	"observability": {
 		"enabled": true,
-	},
+	}
 // Requires paid Workers plan. Uncomment to enable sandboxed plugins.
 // "worker_loaders": [
 //   {
